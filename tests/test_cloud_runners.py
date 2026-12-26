@@ -327,6 +327,7 @@ class CloudRunnersTests(unittest.TestCase):
             "运行(无VAD直出)(GPU).bat",
             "运行(Colab云端GPU).bat",
             "运行(Modal云端GPU).bat",
+            "运行(Modal云端GPU-混音).bat",
             "requirements-cloud.txt",
             "colab/haas_ja_v15_colab.ipynb",
         ):
@@ -335,7 +336,7 @@ class CloudRunnersTests(unittest.TestCase):
         self.assertEqual(nb["nbformat"], 4)
 
         bat_files = sorted(PROJECT_ROOT.glob("*.bat"))
-        self.assertEqual(len(bat_files), 6)
+        self.assertEqual(len(bat_files), 7)
         for bat in bat_files:
             raw = bat.read_bytes()
             self.assertFalse(raw.startswith(b"\xef\xbb\xbf"), f"BOM found in {bat.name}")

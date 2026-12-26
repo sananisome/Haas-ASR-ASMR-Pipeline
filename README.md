@@ -39,7 +39,8 @@
 | `运行(意図整文)(GPU).bat` | 去除口吃/填充词的整洁书面字幕 | `--transcript_mode intended --channel_mode mix --output_format srt,lrc` |
 | `运行(无VAD直出)(GPU).bat` | 不依赖 Whisper-VAD，按官方 30s 静音点直出 | `--no-vad --channel_mode mix --output_format srt` |
 | `运行(Colab云端GPU).bat` | 无本地 GPU 时一键提交 Google Colab CLI | `colab_infer.py --gpu T4 --channel_mode binaural --output_format srt,lrc` |
-| `运行(Modal云端GPU).bat` | Modal Serverless L4 GPU 高速批处理 | `modal_infer.py --gpu L4 --channel-mode binaural --output-format srt,lrc` |
+| `运行(Modal云端GPU).bat` | Modal Serverless L4 GPU 双耳分轨批处理 | `modal_infer.py --gpu L4 --channel-mode binaural --output-format srt,lrc` |
+| `运行(Modal云端GPU-混音).bat` | Modal Serverless L4 GPU 标准混音批处理 | `modal_infer.py --gpu L4 --channel-mode mix --output-format srt,lrc` |
 
 > 双击任意 `.bat` 不拖入文件时，也会进入交互式路径提示界面。
 
