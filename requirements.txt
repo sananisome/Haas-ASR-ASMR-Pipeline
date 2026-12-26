@@ -1,0 +1,10 @@
+torch==2.14.0
+lightning==2.4.0
+nemo-toolkit[asr]==2.7.3
+flash-linear-attention==0.5.2
+haas-asr @ git+https://github.com/third-intelligence/Haas-ASR.git
+onnxruntime>=1.19.0
+soundfile>=0.12.1
+librosa>=0.10.2
+numpy>=1.26.0
+huggingface_hub>=0.26.0
